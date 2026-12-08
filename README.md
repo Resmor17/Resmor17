@@ -23,9 +23,12 @@ Role
 - Deepen my expertise in GCP and AWS
 - Move from C1 to C2 in English
 
-🎯 What drives me
+🎯 What drives me:
 I enjoy programming and the process of analyzing data, uncovering patterns, and communicating conclusions in ways that resonate with others. Whether it's through a detailed report, a concise presentation, or a lighthearted remark, I enjoy making data meaningful
 
-✨ Fun Fact
+✨ Fun Fact:
 I once thought I was a good programmer... then I dove deeper into this world
+
+Email: x.aja@hotmail.com
+Whatsapp: 55 2375 2217
 
